@@ -495,12 +495,12 @@ body:has(#newyear:target) .tt-newyear{display:block}
 
 /* ============ المودال واللايت بوكس والقارئ: :target بدل JS ============ */
 .modal{position:fixed;inset:0;z-index:70;display:none;place-items:center;padding:26px;background:rgba(5,3,7,.86);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.modal:target{display:grid}
+.modal:target{display:grid;opacity:1}
 .modal .modal-card{transform:none}
 .lightbox{position:fixed;inset:0;z-index:80;background:rgba(4,2,6,.94);display:none;place-items:center;padding:18px}
-.lightbox:target{display:grid}
+.lightbox:target{display:grid;opacity:1}
 .reader{display:none}
-.reader:target{display:flex}
+.reader:target{display:flex;opacity:1;transform:none}
 .reader-close{display:grid;place-items:center;text-decoration:none;line-height:1}
 
 /* ============ أجزاء الرسالة: details/summary ============ */
