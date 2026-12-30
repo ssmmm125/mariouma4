@@ -598,3 +598,17 @@ body:has(#letter:target) .tabbar .tab[href="#letter"]{color:#f4d99a;background:r
 .num-row.is-today .num-wa{opacity:.95}
 .today-link{display:block;text-decoration:none;color:inherit}
 .today-cta{margin:12px 0 0;font-size:12px;letter-spacing:.08em;color:#f0d49b}
+
+/* ============ كارت «كلميني» على واتساب ============ */
+.call-card{padding:22px 22px 20px;text-align:center}
+.call-x{font-family:'Ruqaa',serif;font-size:20px;line-height:2;margin:0;color:#fbf3e6}
+.call-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  margin:16px auto 0;padding:12px 26px;border-radius:99px;text-decoration:none;
+  background:linear-gradient(140deg,#f8e6b2,#d3a856 60%,#a97d2c);color:#2a1a05;
+  font-family:'CairoX',sans-serif;font-weight:800;font-size:16px;
+  box-shadow:0 12px 26px rgba(233,201,126,.26),inset 0 1px 0 rgba(255,255,255,.55);
+}
+.call-ico{display:grid;place-items:center;width:22px;height:22px}
+.call-ico svg{width:19px;height:19px;fill:#12603a}
+.call-txt{line-height:1}
