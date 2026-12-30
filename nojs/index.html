@@ -9,7 +9,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <title>مريومة</title>
-<link rel="stylesheet" href="style.css?v=1798673471">
+<link rel="stylesheet" href="style.css?v=1798673636">
 </head>
 <body>
 
@@ -50,7 +50,7 @@
       </span>
       <span class="brand-b">مريومة</span>
     </div>
-    <h2 class="page-title gold-foil" id="pageTitle"><span class="tt tt-home">مريومة</span><span class="tt tt-daily">رسالة النهاردة</span><span class="tt tt-memories">ذكرياتنا</span><span class="tt tt-song">أغنية</span><span class="tt tt-newyear">رأس السنة</span></h2>
+    <h2 class="page-title gold-foil" id="pageTitle"><span class="tt tt-home">مريومة</span><span class="tt tt-daily">رسالة النهاردة</span><span class="tt tt-memories">ذكرياتنا</span><span class="tt tt-song">أغنية</span><span class="tt tt-newyear">رأس السنة</span><span class="tt tt-dates">مواعيدنا</span><span class="tt tt-reasons">أسباب بحبك</span><span class="tt tt-questions">أسئلة</span><span class="tt tt-wish">وحشتيني</span></h2>
   </header>
 
   <div class="screens" id="screens">
@@ -64,7 +64,7 @@
             <svg viewBox="0 0 32 29" aria-hidden="true"><path d="M16 28.5C6.5 22 0 16.4 0 9.9 0 4.4 4.3 0 9.6 0 12.3 0 14.7 1.3 16 3.4 17.3 1.3 19.7 0 22.4 0 27.7 0 32 4.4 32 9.9c0 6.5-6.5 12.1-16 18.6z"/></svg>
           </span>
         </div>
-        <p class="letter-text" id="dailyFull">كل مرة أشوفك بحس إني بشوفك أول مرة.</p>
+        <p class="letter-text" id="dailyFull">نفسي أعملك حاجة تفرحك النهاردة</p>
         <p class="letter-sign">— حمودة</p>
       </article>
       <p class="hint">رسالة جديدة كل يوم، بتتغيّر لوحدها.</p>
@@ -169,8 +169,8 @@
         <div class="countdown" id="countdown">
           <div class="cd-cell"><span class="cd-num" id="cdDays">0</span><span class="cd-cap">يوم</span></div>
           <div class="cd-cell"><span class="cd-num" id="cdHours">22</span><span class="cd-cap">ساعة</span></div>
-          <div class="cd-cell"><span class="cd-num" id="cdMins">28</span><span class="cd-cap">دقيقة</span></div>
-          <div class="cd-cell"><span class="cd-num" id="cdSecs">48</span><span class="cd-cap">ثانية</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cdMins">26</span><span class="cd-cap">دقيقة</span></div>
+          <div class="cd-cell"><span class="cd-num" id="cdSecs">03</span><span class="cd-cap">ثانية</span></div>
         </div>
         <div class="ny-after" id="nyAfter" hidden>
           <p class="ny-after-title gold-foil" id="nyAfterTitle">كل سنة وإنتي معايا يا مريومة ❤</p>
@@ -186,6 +186,127 @@
       <p class="hint">استني لما الساعة تعدّي ١٢، وشوفي.</p>
     </section>
 
+    <!-- مواعيدنا -->
+    <section class="screen" id="dates" data-screen="dates">
+      <article class="card">
+        <p class="card-kicker">مواعيدنا</p>
+        <div class="date-list">
+<div class="date-item"><span class="date-label">تاريخ الخطوبة</span><span class="date-val">٦ / ١١ / ٢٠٢٦</span><span class="date-note">يوم ما اتخطبنا</span></div>
+<div class="date-item"><span class="date-label">تاريخ الجواز</span><span class="date-val">٢٠٢٨ / ؟ / ؟</span><span class="date-note">السنة بس، والباقي لسه بنختاره</span></div>
+<div class="date-item"><span class="date-label">عيد ميلادها</span><span class="date-val">٦ / ١١ / ٢٠٠٣</span><span class="date-note">مريم</span></div>
+        </div>
+      </article>
+      <div class="cd-chips">
+        <div class="cd-chip"><span class="cd-chip-n" id="wedDays">366</span><span class="cd-chip-c">يوم على سنة الجواز</span></div>
+        <div class="cd-chip"><span class="cd-chip-n" id="bdayDays">310</span><span class="cd-chip-c">يوم على عيد ميلادها</span></div>
+      </div>
+      <p class="hint">التواريخ اللي بينا، واللي جاي.</p>
+    </section>
+
+    <!-- أسباب بحبك -->
+    <section class="screen" id="reasons" data-screen="reasons">
+      <article class="card today-card">
+        <p class="card-kicker">سبب النهاردة</p>
+        <p class="today-x" id="todayReason">عشان انتي أول حاجة بفكر فيها الصبح</p>
+        <p class="today-n" id="todayReasonN">سبب ١ من ٣٠</p>
+      </article>
+      <article class="card">
+        <p class="card-kicker">الـ٣٠ سبب</p>
+        <ul class="num-list" id="reasonList">
+<li class="num-row is-today" data-i="0"><span class="num-n">١</span><span class="num-x">عشان انتي أول حاجة بفكر فيها الصبح</span></li>
+<li class="num-row" data-i="1"><span class="num-n">٢</span><span class="num-x">عشان ضحكتك بتغير يومي كله</span></li>
+<li class="num-row" data-i="2"><span class="num-n">٣</span><span class="num-x">عشان بتفتكري الحاجات الصغيرة اللي بقولها</span></li>
+<li class="num-row" data-i="3"><span class="num-n">٤</span><span class="num-x">عشان بتزعليلي وأنا زعلان</span></li>
+<li class="num-row" data-i="4"><span class="num-n">٥</span><span class="num-x">عشان بتخافي عليّا أكتر من نفسك</span></li>
+<li class="num-row" data-i="5"><span class="num-n">٦</span><span class="num-x">عشان صوتك بيريّحني</span></li>
+<li class="num-row" data-i="6"><span class="num-n">٧</span><span class="num-x">عشان انتي أذكى واحدة أعرفها</span></li>
+<li class="num-row" data-i="7"><span class="num-n">٨</span><span class="num-x">عشان بتقوليلي الحقيقة حتى لو وجعاني</span></li>
+<li class="num-row" data-i="8"><span class="num-n">٩</span><span class="num-x">عشان بتفتكري ربنا في كل حاجة</span></li>
+<li class="num-row" data-i="9"><span class="num-n">١٠</span><span class="num-x">عشان انتي بسيطة ومش بتتكلفي</span></li>
+<li class="num-row" data-i="10"><span class="num-n">١١</span><span class="num-x">عشان عينيك لما ببصلك فيها بنسى الدنيا</span></li>
+<li class="num-row" data-i="11"><span class="num-n">١٢</span><span class="num-x">عشان بتضحكي على كلامي البايخ</span></li>
+<li class="num-row" data-i="12"><span class="num-n">١٣</span><span class="num-x">عشان بتحترمي أهلك</span></li>
+<li class="num-row" data-i="13"><span class="num-n">١٤</span><span class="num-x">عشان بتشدّي في وقتي لما أتعب</span></li>
+<li class="num-row" data-i="14"><span class="num-n">١٥</span><span class="num-x">عشان انتي أول واحدة حسيت معاها إني في بيتي</span></li>
+<li class="num-row" data-i="15"><span class="num-n">١٦</span><span class="num-x">عشان بتفتكري الأكلات اللي بحبها</span></li>
+<li class="num-row" data-i="16"><span class="num-n">١٧</span><span class="num-x">عشان بتغيري عليّا</span></li>
+<li class="num-row" data-i="17"><span class="num-n">١٨</span><span class="num-x">عشان بتصبر عليّا لما ببقى مش موجود</span></li>
+<li class="num-row" data-i="18"><span class="num-n">١٩</span><span class="num-x">عشان بتشجعيني في شغلي</span></li>
+<li class="num-row" data-i="19"><span class="num-n">٢٠</span><span class="num-x">عشان بتفتحيلي نفسي أحكي</span></li>
+<li class="num-row" data-i="20"><span class="num-n">٢١</span><span class="num-x">عشان انتي جميلة من غير ما تحاولي</span></li>
+<li class="num-row" data-i="21"><span class="num-n">٢٢</span><span class="num-x">عشان بتفتكري تواريخنا</span></li>
+<li class="num-row" data-i="22"><span class="num-n">٢٣</span><span class="num-x">عشان بتخافي على سمعتي</span></li>
+<li class="num-row" data-i="23"><span class="num-n">٢٤</span><span class="num-x">عشان بتحسني من غير ما أتكلم</span></li>
+<li class="num-row" data-i="24"><span class="num-n">٢٥</span><span class="num-x">عشان بتفتكري ماما</span></li>
+<li class="num-row" data-i="25"><span class="num-n">٢٦</span><span class="num-x">عشان انتي سندي لما مفيش حد</span></li>
+<li class="num-row" data-i="26"><span class="num-n">٢٧</span><span class="num-x">عشان بتوعدي وبتوفي</span></li>
+<li class="num-row" data-i="27"><span class="num-n">٢٨</span><span class="num-x">عشان انتي مش بتقارني حد بحد</span></li>
+<li class="num-row" data-i="28"><span class="num-n">٢٩</span><span class="num-x">عشان نفسي أشوفك أم ولادي</span></li>
+<li class="num-row" data-i="29"><span class="num-n">٣٠</span><span class="num-x">عشان انتي انتي وخلاص</span></li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- أسئلة -->
+    <section class="screen" id="questions" data-screen="questions">
+      <article class="card today-card">
+        <p class="card-kicker">سؤال النهاردة</p>
+        <p class="today-x" id="todayQ">إيه أكتر حاجة نفسك أقولها لكل الناس عنك</p>
+        <p class="today-n" id="todayQN">سؤال ٢٥ من ٢٥</p>
+      </article>
+      <article class="card">
+        <p class="card-kicker">كل الأسئلة</p>
+        <ul class="num-list" id="questionList">
+<li class="num-row" data-i="0"><span class="num-n">١</span><span class="num-x">لو لقيتي فيا حاجة واحدة تغيريها هتكون ايه</span></li>
+<li class="num-row" data-i="1"><span class="num-n">٢</span><span class="num-x">أول حاجة لاحظتيها فيّا ايه</span></li>
+<li class="num-row" data-i="2"><span class="num-n">٣</span><span class="num-x">أكتر يوم حسّيتي فيه إنك مرتاحة معايا</span></li>
+<li class="num-row" data-i="3"><span class="num-n">٤</span><span class="num-x">لو نقدر نسافر بكرة تروحي فين</span></li>
+<li class="num-row" data-i="4"><span class="num-n">٥</span><span class="num-x">إيه الحاجة اللي نفسك أقولها ليكي وأنا مش بقولها</span></li>
+<li class="num-row" data-i="5"><span class="num-n">٦</span><span class="num-x">إيه أكتر حاجة بتخوفك في المستقبل</span></li>
+<li class="num-row" data-i="6"><span class="num-n">٧</span><span class="num-x">لو رجعنا لأول يوم هتعملي نفس الحاجة</span></li>
+<li class="num-row" data-i="7"><span class="num-n">٨</span><span class="num-x">إيه أكتر موقف ضحكتي فيه مني</span></li>
+<li class="num-row" data-i="8"><span class="num-n">٩</span><span class="num-x">إيه اللي بيفرق معاكي أكتر الكلام ولا الأفعال</span></li>
+<li class="num-row" data-i="9"><span class="num-n">١٠</span><span class="num-x">لو أنا زعلتك تحبي أتصرف إزاي</span></li>
+<li class="num-row" data-i="10"><span class="num-n">١١</span><span class="num-x">إيه أكتر حاجة بتحسيها نقص عندي</span></li>
+<li class="num-row" data-i="11"><span class="num-n">١٢</span><span class="num-x">فين نفسك نعيش بعد الجواز</span></li>
+<li class="num-row" data-i="12"><span class="num-n">١٣</span><span class="num-x">إيه الحاجة اللي بتخليكي تحسي إنك محبوبة</span></li>
+<li class="num-row" data-i="13"><span class="num-n">١٤</span><span class="num-x">إيه أحلامك اللي نفسك تحقيقيها</span></li>
+<li class="num-row" data-i="14"><span class="num-n">١٥</span><span class="num-x">إيه اللي بيضايقك وأنا بعمله ومش عارف</span></li>
+<li class="num-row" data-i="15"><span class="num-n">١٦</span><span class="num-x">لو عندك يوم كامل من غير مسؤولية هتعملي ايه</span></li>
+<li class="num-row" data-i="16"><span class="num-n">١٧</span><span class="num-x">إيه أحلى كلمة قلتهالك</span></li>
+<li class="num-row" data-i="17"><span class="num-n">١٨</span><span class="num-x">إيه أوحش حاجة قلتهالك</span></li>
+<li class="num-row" data-i="18"><span class="num-n">١٩</span><span class="num-x">تحبي نتكلم في إيه وأنا دايمًا بسكت عنه</span></li>
+<li class="num-row" data-i="19"><span class="num-n">٢٠</span><span class="num-x">إيه اللي بيطمنك لما بتزعلي</span></li>
+<li class="num-row" data-i="20"><span class="num-n">٢١</span><span class="num-x">لو كتبتي رسالة لنفسك بعد ١٠ سنين هتقوليها ايه</span></li>
+<li class="num-row" data-i="21"><span class="num-n">٢٢</span><span class="num-x">إيه اللي نفسك نعمله قبل الجواز</span></li>
+<li class="num-row" data-i="22"><span class="num-n">٢٣</span><span class="num-x">إيه أحلى ذكرى بينا</span></li>
+<li class="num-row" data-i="23"><span class="num-n">٢٤</span><span class="num-x">إيه اللي بيخليكي تحبي ترجعي للبيت</span></li>
+<li class="num-row is-today" data-i="24"><span class="num-n">٢٥</span><span class="num-x">إيه أكتر حاجة نفسك أقولها لكل الناس عنك</span></li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- وحشتيني -->
+    <section class="screen" id="wish" data-screen="wish">
+      <article class="card wa-head">
+        <p class="wa-head-x">دي رسالة هتتبعتلي أنا. مش عارف هتختاري أنهي واحدة، وهشوفها أول مرة لما تبعتيهالي.</p>
+      </article>
+      <div class="wa-list">
+<a class="wa-card" href="https://wa.me/201003893620?text=%D9%88%D8%AD%D8%B4%D8%AA%D9%8A%D9%86%D9%8A" target="_blank" rel="noopener noreferrer"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg></span><span class="wa-txt">وحشتيني</span><span class="wa-go">إرسال</span></a>
+<a class="wa-card" href="https://wa.me/201003893620?text=%D8%A3%D9%86%D8%A7%20%D9%85%D8%A8%D8%B3%D9%88%D8%B7%D8%A9%20%D8%A5%D9%86%D9%83%20%D9%81%D9%8A%20%D8%AD%D9%8A%D8%A7%D8%AA%D9%8A" target="_blank" rel="noopener noreferrer"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg></span><span class="wa-txt">أنا مبسوطة إنك في حياتي</span><span class="wa-go">إرسال</span></a>
+<a class="wa-card" href="https://wa.me/201003893620?text=%D8%A8%D9%81%D9%83%D8%B1%20%D9%81%D9%8A%D9%83" target="_blank" rel="noopener noreferrer"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg></span><span class="wa-txt">بفكر فيك</span><span class="wa-go">إرسال</span></a>
+<a class="wa-card" href="https://wa.me/201003893620?text=%D9%86%D9%81%D8%B3%D9%8A%20%D8%A3%D8%B4%D9%88%D9%81%D9%83" target="_blank" rel="noopener noreferrer"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg></span><span class="wa-txt">نفسي أشوفك</span><span class="wa-go">إرسال</span></a>
+<a class="wa-card" href="https://wa.me/201003893620?text=%D8%A3%D9%86%D8%A7%20%D8%B2%D8%B9%D9%84%D8%A7%D9%86%D8%A9%20%D9%85%D9%86%D9%83%20%D8%B4%D9%88%D9%8A%D8%A9" target="_blank" rel="noopener noreferrer"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg></span><span class="wa-txt">أنا زعلانة منك شوية</span><span class="wa-go">إرسال</span></a>
+<a class="wa-card" href="https://wa.me/201003893620?text=%D9%83%D9%84%D9%85%D9%86%D9%8A" target="_blank" rel="noopener noreferrer"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg></span><span class="wa-txt">كلمني</span><span class="wa-go">إرسال</span></a>
+<a class="wa-card" href="https://wa.me/201003893620?text=%D8%A3%D9%86%D8%A7%20%D9%81%D8%AE%D9%88%D8%B1%D8%A9%20%D8%A8%D9%8A%D9%83" target="_blank" rel="noopener noreferrer"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg></span><span class="wa-txt">أنا فخورة بيك</span><span class="wa-go">إرسال</span></a>
+<a class="wa-card" href="https://wa.me/201003893620?text=%D8%A8%D8%AD%D8%A8%D9%83" target="_blank" rel="noopener noreferrer"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg></span><span class="wa-txt">بحبك</span><span class="wa-go">إرسال</span></a>
+<a class="wa-card" href="https://wa.me/201003893620?text=%D8%B1%D8%A8%D9%86%D8%A7%20%D9%8A%D8%AE%D9%84%D9%8A%D9%83%20%D9%84%D9%8A%D9%91" target="_blank" rel="noopener noreferrer"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg></span><span class="wa-txt">ربنا يخليك ليّ</span><span class="wa-go">إرسال</span></a>
+<a class="wa-card" href="https://wa.me/201003893620?text=%D9%87%D8%A7%D8%AA%20%D9%84%D9%8A%20%D8%AD%D8%A7%D8%AC%D8%A9%20%D8%AD%D9%84%D9%88%D8%A9" target="_blank" rel="noopener noreferrer"><span class="wa-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.05 4.91A9.82 9.82 0 0 0 12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.78 1.22h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.02zM12.05 20.15h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.18 8.18 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23a8.2 8.2 0 0 1 8.24 8.24c0 4.54-3.7 8.23-8.24 8.23zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.4-.12-.56.13-.17.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.39.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.35-.77-1.85-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.23.25-.87.85-.87 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg></span><span class="wa-txt">هات لي حاجة حلوة</span><span class="wa-go">إرسال</span></a>
+      </div>
+      <p class="hint">كل واحدة بتفتح واتساب على رقم حمودة، والنص جاهز — ابعتيها بلمسة.</p>
+    </section>
+
+
     <!-- البيت -->
     <section class="screen" id="app" data-screen="home">
       <article class="card counter-card">
@@ -198,9 +319,37 @@
 
       <article class="card daily-card">
         <p class="card-kicker">رسالة النهاردة</p>
-        <p class="daily-text" id="homeDaily">كل مرة أشوفك بحس إني بشوفك أول مرة.</p>
+        <p class="daily-text" id="homeDaily">نفسي أعملك حاجة تفرحك النهاردة</p>
         <p class="daily-date" id="homeDate">الخميس، ٣١ ديسمبر</p>
       </article>
+
+      <a class="card section-card" href="#reasons">
+        <p class="card-kicker">أسباب بحبك</p>
+        <p class="sc-main">عشان انتي أول حاجة بفكر فيها الصبح</p>
+        <p class="sc-meta">سبب النهاردة · ٣٠ سبب، واحد كل يوم · افتحي القايمة</p>
+      </a>
+
+      <a class="card section-card" href="#questions">
+        <p class="card-kicker">سؤال النهاردة</p>
+        <p class="sc-main">إيه أكتر حاجة نفسك أقولها لكل الناس عنك</p>
+        <p class="sc-meta">٢٥ سؤال · كل يوم سؤال</p>
+      </a>
+
+      <a class="card section-card" href="#dates">
+        <p class="card-kicker">مواعيدنا</p>
+        <div class="sc-dates">
+          <span class="sc-date"><span class="sc-dl">الخطوبة</span><span class="sc-dv">٦ / ١١ / ٢٠٢٦</span></span>
+          <span class="sc-date"><span class="sc-dl">الجواز</span><span class="sc-dv">٢٠٢٨ / ؟ / ؟</span></span>
+        </div>
+        <p class="sc-meta">باقي 366 يوم على سنة الجواز · وعيد ميلادها بعد 310 يوم</p>
+      </a>
+
+      <a class="card section-card" href="#wish">
+        <p class="card-kicker">وحشتيني</p>
+        <p class="sc-main">١٠ رسالة جاهزة تبعتيها لحمودة بلمسة</p>
+        <p class="sc-meta">بتفتح واتساب والنص مكتوب على طول</p>
+      </a>
+
 
       <a class="sweet-wide" id="sweetWide" href="#sweet2">
         <svg viewBox="0 0 32 29" aria-hidden="true"><path d="M16 28.5C6.5 22 0 16.4 0 9.9 0 4.4 4.3 0 9.6 0 12.3 0 14.7 1.3 16 3.4 17.3 1.3 19.7 0 22.4 0 27.7 0 32 4.4 32 9.9c0 6.5-6.5 12.1-16 18.6z"/></svg>
