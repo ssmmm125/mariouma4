@@ -515,3 +515,61 @@ body:has(#newyear:target) .tt-newyear{display:block}
 .sweet-wide,.fab,.letter-link-card,.memory-card,.btn-gold,.btn-ghost,.intro-btn{text-decoration:none}
 .btn-gold,.btn-ghost{display:block;text-align:center;font-family:'CairoX',sans-serif}
 .memory-card{display:block}
+
+/* ============ أقسام جديدة: مواعيدنا / أسباب بحبك / أسئلة / وحشتيني ============ */
+.section-card{display:block;text-decoration:none;color:inherit}
+.section-card .card-kicker{margin-bottom:8px}
+.sc-main{font-family:'Ruqaa',serif;font-size:21px;line-height:1.95;margin:0;color:#fbf3e6}
+.sc-meta{margin:12px 0 0;font-size:12.5px;color:rgba(233,201,126,.72);line-height:1.9}
+.sc-dates{display:flex;gap:10px;flex-wrap:wrap;margin-top:2px}
+.sc-date{flex:1 1 44%;border:1px solid rgba(233,201,126,.18);border-radius:18px;padding:12px 14px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015))}
+.sc-dl{display:block;font-size:11.5px;letter-spacing:.14em;color:rgba(246,236,224,.55);margin-bottom:6px}
+.sc-dv{display:block;font-family:'CairoX',sans-serif;font-weight:800;font-size:19px;color:#fbf0d6;unicode-bidi:isolate}
+
+.today-card{text-align:center}
+.today-x{font-family:'Ruqaa',serif;font-size:24px;line-height:1.95;margin:6px 0 0;color:#fbf3e6}
+.today-n{margin:14px 0 0;font-size:12px;letter-spacing:.12em;color:rgba(233,201,126,.7)}
+
+.num-list{list-style:none;margin:0;padding:0}
+.num-row{display:flex;gap:12px;align-items:flex-start;padding:13px 2px;border-bottom:1px solid rgba(233,201,126,.11)}
+.num-row:last-child{border-bottom:0}
+.num-n{flex:0 0 30px;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font-size:12.5px;font-weight:700;color:#2a1a05;background:linear-gradient(140deg,#f8e6b2,#d3a856);margin-top:2px}
+.num-x{font-size:15px;line-height:1.95;color:rgba(246,236,224,.9)}
+.num-row.is-today{background:linear-gradient(90deg,rgba(233,201,126,.12),rgba(233,201,126,0));border-radius:16px;border-bottom-color:transparent;padding-inline:10px}
+.num-row.is-today .num-x{color:#fbf3e6;font-weight:600}
+
+.date-list{display:flex;flex-direction:column;gap:12px}
+.date-item{border:1px solid rgba(233,201,126,.16);border-radius:20px;padding:16px 18px;background:linear-gradient(180deg,rgba(255,255,255,.05),rgba(255,255,255,.015))}
+.date-label{display:block;font-size:12px;letter-spacing:.16em;color:rgba(233,201,126,.85);margin-bottom:8px}
+.date-val{display:block;font-family:'CairoX',sans-serif;font-weight:800;font-size:24px;color:#fbf0d6;unicode-bidi:isolate}
+.date-note{display:block;margin-top:6px;font-size:12.5px;color:rgba(246,236,224,.5)}
+.cd-chips{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+.cd-chip{border-radius:20px;padding:16px 10px;text-align:center;border:1px solid rgba(233,201,126,.18);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.015))}
+.cd-chip-n{display:block;font-family:'CairoX',sans-serif;font-weight:800;font-size:24px;color:#fbf0d6;font-variant-numeric:tabular-nums}
+.cd-chip-c{display:block;margin-top:6px;font-size:11.5px;color:rgba(246,236,224,.55);line-height:1.7}
+
+.wa-head{padding:22px}
+.wa-head-x{font-family:'Ruqaa',serif;font-size:19px;line-height:1.95;margin:0;color:#fbf3e6}
+.wa-list{display:flex;flex-direction:column;gap:11px;margin-bottom:16px}
+.wa-card{display:flex;align-items:center;gap:14px;padding:15px 17px;border-radius:22px;text-decoration:none;color:#fbf3e6;border:1px solid rgba(233,201,126,.2);background:linear-gradient(165deg,rgba(38,22,34,.96),rgba(14,8,14,.96));box-shadow:var(--shadow)}
+.wa-ico{flex:0 0 38px;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#25d366}
+.wa-ico svg{width:22px;height:22px;fill:#fff;display:block}
+.wa-txt{font-family:'Ruqaa',serif;font-size:19px;line-height:1.7}
+.wa-go{margin-inline-start:auto;font-size:11.5px;letter-spacing:.1em;color:rgba(240,212,155,.85)}
+
+body:has(#dates:target) .tt-home,
+body:has(#reasons:target) .tt-home,
+body:has(#questions:target) .tt-home,
+body:has(#wish:target) .tt-home{display:none}
+body:has(#dates:target) .tt-dates,
+body:has(#reasons:target) .tt-reasons,
+body:has(#questions:target) .tt-questions,
+body:has(#wish:target) .tt-wish{display:block}
+#dates:target ~ .tabbar .tab[href="#app"],
+#reasons:target ~ .tabbar .tab[href="#app"],
+#questions:target ~ .tabbar .tab[href="#app"],
+#wish:target ~ .tabbar .tab[href="#app"]{color:#f4d99a;background:rgba(233,201,126,.12)}
+#dates:target ~ .tabbar .tab[href="#daily"],
+#reasons:target ~ .tabbar .tab[href="#daily"],
+#questions:target ~ .tabbar .tab[href="#daily"],
+#wish:target ~ .tabbar .tab[href="#daily"]{color:rgba(246,236,224,.5);background:none}
