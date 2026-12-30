@@ -573,3 +573,20 @@ body:has(#wish:target) .tt-wish{display:block}
 #reasons:target ~ .tabbar .tab[href="#daily"],
 #questions:target ~ .tabbar .tab[href="#daily"],
 #wish:target ~ .tabbar .tab[href="#daily"]{color:rgba(246,236,224,.5);background:none}
+
+/* ============ التاب السادس: رسالتي ============ */
+.tabbar{grid-template-columns:repeat(6,1fr);padding:8px 4px}
+.tab{font-size:9.8px;padding:7px 0;gap:2px}
+.tab svg{width:19px;height:19px}
+body:has(#letter:target) .tabbar .tab[href="#letter"]{color:#f4d99a;background:rgba(233,201,126,.12)}
+#app:target ~ .tabbar .tab[href="#letter"],
+#daily:target ~ .tabbar .tab[href="#letter"],
+#memories:target ~ .tabbar .tab[href="#letter"],
+#song:target ~ .tabbar .tab[href="#letter"],
+#newyear:target ~ .tabbar .tab[href="#letter"],
+#dates:target ~ .tabbar .tab[href="#letter"],
+#reasons:target ~ .tabbar .tab[href="#letter"],
+#questions:target ~ .tabbar .tab[href="#letter"],
+#wish:target ~ .tabbar .tab[href="#letter"]{color:rgba(246,236,224,.5);background:none}
+/* كارت الرسالة في البيت */
+#openLetterHome{margin-bottom:16px}
