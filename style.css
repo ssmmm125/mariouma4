@@ -590,3 +590,11 @@ body:has(#letter:target) .tabbar .tab[href="#letter"]{color:#f4d99a;background:r
 #wish:target ~ .tabbar .tab[href="#letter"]{color:rgba(246,236,224,.5);background:none}
 /* كارت الرسالة في البيت */
 #openLetterHome{margin-bottom:16px}
+
+/* ============ أسئلة قابلة للإرسال على واتساب ============ */
+.num-list a.num-row{text-decoration:none;color:inherit}
+.num-wa{flex:0 0 18px;margin-inline-start:auto;display:grid;place-items:center;opacity:.55}
+.num-wa svg{width:15px;height:15px;fill:#25d366}
+.num-row.is-today .num-wa{opacity:.95}
+.today-link{display:block;text-decoration:none;color:inherit}
+.today-cta{margin:12px 0 0;font-size:12px;letter-spacing:.08em;color:#f0d49b}
