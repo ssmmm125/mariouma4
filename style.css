@@ -612,3 +612,6 @@ body:has(#letter:target) .tabbar .tab[href="#letter"]{color:#f4d99a;background:r
 .call-ico{display:grid;place-items:center;width:22px;height:22px}
 .call-ico svg{width:19px;height:19px;fill:#12603a}
 .call-txt{line-height:1}
+
+/* الزرار العايم بيختفي في البيت لأن فيه زرار «افتحي حاجة حلوة» في نفس الشاشة — عشان ما يغطّيش كارت «كلميني» */
+body:has(#app:target) .fab{display:none}
