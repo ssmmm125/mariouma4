@@ -358,15 +358,15 @@ body:has(.modal:target) .intro{display:none}
 .tab svg{width:20px;height:20px;fill:currentColor;opacity:.9}
 .tab.is-active{color:#f4d99a;background:rgba(233,201,126,.12)}
 .fab{
-  position:fixed;bottom:calc(96px + var(--safe-b));inset-inline-end:18px;z-index:41;
-  width:54px;height:54px;border-radius:50%;border:1px solid rgba(233,201,126,.4);
+  position:relative;z-index:41;align-self:center;justify-self:center;
+  width:44px;height:44px;border-radius:50%;border:1px solid rgba(233,201,126,.4);
   display:grid;place-items:center;
   background:linear-gradient(140deg,rgba(233,201,126,.95),#c79a45);
-  box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 0 0 rgba(233,201,126,.4);
+  box-shadow:0 6px 14px rgba(0,0,0,.45),0 0 0 0 rgba(233,201,126,.4);
   animation:pulseRing 3.2s ease-out infinite;
 }
-.fab svg{width:22px;height:22px;fill:#2a1a05}
-@keyframes pulseRing{0%{box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 0 0 rgba(233,201,126,.45)}70%{box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 0 16px rgba(233,201,126,0)}100%{box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 0 0 rgba(233,201,126,0)}}
+.fab svg{width:19px;height:19px;fill:#2a1a05}
+@keyframes pulseRing{0%{box-shadow:0 6px 14px rgba(0,0,0,.45),0 0 0 0 rgba(233,201,126,.45)}70%{box-shadow:0 6px 14px rgba(0,0,0,.45),0 0 0 10px rgba(233,201,126,0)}100%{box-shadow:0 6px 14px rgba(0,0,0,.45),0 0 0 0 rgba(233,201,126,0)}}
 
 /* ============ مودال ============ */
 .modal{
@@ -575,7 +575,7 @@ body:has(#wish:target) .tt-wish{display:block}
 #wish:target ~ .tabbar .tab[href="#daily"]{color:rgba(246,236,224,.5);background:none}
 
 /* ============ التاب السادس: رسالتي ============ */
-.tabbar{grid-template-columns:repeat(6,1fr);padding:8px 4px}
+.tabbar{grid-template-columns:repeat(6,1fr) auto;padding:8px 4px}
 .tab{font-size:9.8px;padding:7px 0;gap:2px}
 .tab svg{width:19px;height:19px}
 body:has(#letter:target) .tabbar .tab[href="#letter"]{color:#f4d99a;background:rgba(233,201,126,.12)}
